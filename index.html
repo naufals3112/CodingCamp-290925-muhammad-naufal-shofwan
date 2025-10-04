@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mintodo — Light</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="shell">
+      <header class="header">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">✓</span>
+          <h1>Mintodo</h1>
+        </div>
+        <div class="filters">
+          <label class="sr-only" for="filter">Filter</label>
+          <select id="filter" class="select">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="done">Done</option>
+          </select>
+          <button id="clearAll" class="btn ghost" title="Delete all tasks">
+            <span class="ic ic-trash"></span><span class="hide-sm">Delete All</span>
+          </button>
+        </div>
+      </header>
+
+      <form id="form" class="form" autocomplete="off">
+        <div class="field">
+          <label class="sr-only" for="title">Task</label>
+          <input id="title" class="input" type="text" placeholder="What needs to be done?" maxlength="100" required />
+        </div>
+        <div class="field">
+          <label class="sr-only" for="dueDate">Due date</label>
+          <input id="dueDate" class="input" type="date" required />
+        </div>
+        <button class="btn add" type="submit" title="Add task">
+          <span class="ic ic-plus"></span><span class="hide-sm">Add</span>
+        </button>
+      </form>
+
+      <p id="error" class="error" role="alert" aria-live="polite"></p>
+      <div class="list" id="list"></div>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
